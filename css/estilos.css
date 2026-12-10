@@ -1,0 +1,336 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+main{
+    padding-top: 8.5%;
+    
+}
+
+header{
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    position: fixed;
+    z-index: 1000;
+    width: 98%;
+    margin-left: 1%;
+    margin-right: 1%;
+    background-color: #bb8da2;
+    border: solid  #aa9551 3px;
+    border-radius: 10px;
+
+}
+
+.hamburger{
+    display: none;
+    cursor: pointer;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+nav ul{
+    display: flex;
+    list-style: none; 
+    gap: 10px; 
+    
+}
+
+nav a{
+    color: #ffe17d;
+    text-decoration: none;
+    font-size: 1.25em;
+    font-family: "PT Serif", "IBM Plex Serif", sans-serif;
+    display: block;
+   
+}
+
+nav a:hover{
+    font-size: 1.5em;
+    color: #ffc400;
+    transition: 0.5s ease;
+}
+
+a:hover{
+    font-size: 1.05em;
+    color: #d1b34e;
+    transition: 0.2s ease;
+}
+
+.secoes_texto{
+    display: flex;
+    margin: 2% 5%;
+    gap: 30px;
+}
+
+#apresentacao{
+    margin: 2%;
+    scroll-margin-top: 150px;
+}
+
+#passado,  #presente, #futuro, #galeria{
+    scroll-margin-top: 170px;
+}
+
+
+.titulos_gerais{
+    margin: 1% 2%;
+    color: #867028;
+    font-family: Italianno, Allura, cursive;
+    font-size: 2.5em;
+    font-weight: normal;
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:#bb8da2;
+    border: solid  #aa9551;
+    border-radius: 10px;
+    color:#ffe17d;
+    text-shadow: 2px 4px 6px rgba(0, 0, 0, 0.35);
+    margin-left: 1%;
+    margin-right: 1%;
+    padding: 2%;
+    font-family: "PT Serif", "IBM Plex Serif", sans-serif;
+    font-weight: bolder;
+}
+
+body{
+    background-color: #F2D5C4;
+}
+
+hr{
+    border: none;
+    height: 2px;
+    background-color: #977c24;
+}
+
+main img{
+    border: 10px double #aa9551;
+}
+
+section p{
+    margin-bottom: 1.5%;
+    font-family: "PT Serif", "IBM Plex Serif", sans-serif;
+    text-align: justify;
+}
+
+#secao_galeria{
+    margin: 5% 3%;
+    margin-bottom: 0%;
+    justify-content: space-evenly;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    
+}
+
+.img_galeria{
+   margin-bottom: 10%;
+   transition: transform 0.3s ease;
+   
+}
+
+.img_galeria:hover{
+    transform: scale(1.1);
+}
+
+.img_galeria figcaption{
+   color: #867028;
+   font-size: 1.3em;
+   text-align: center;
+   font-family: "PT Serif", "IBM Plex Serif", sans-serif;
+
+}
+
+#titulos_principais{
+    font-family: "Great Vibes", Allura, Italianno, cursive;
+    font-size: 1.5em;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    color:#ffe17d;
+    text-shadow: 2px 4px 6px rgba(0, 0, 0, 0.35);
+    font-weight: normal;
+}
+
+
+a{
+    color:#9e7d12;
+    font-family: "PT Serif", "IBM Plex Serif", sans-serif;
+    cursor: pointer;
+}
+
+.links_gerais{
+    font-weight: bolder;
+}
+
+.imagens_gerais, .imagens_gerais2, .imagens_texto{
+    max-width: 100vw;
+    height: auto; 
+}
+
+.paragrafo_resumo{
+    display: none;
+}
+
+#botao_voltar{
+    font-size: 4em;
+    text-decoration: none;
+    color: #a18731;
+    text-shadow: 2px 4px 6px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease;
+}
+
+.itens_voltar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 1%;
+    
+}
+
+.itens_voltar label{
+    font-size: 1.1em;
+    color: #867028;
+    font-family: "PT Serif", "IBM Plex Serif", sans-serif;
+}
+
+#botao_voltar:hover{
+    color: #daad19;
+    transform: scale(1.2);
+    
+}
+
+
+@media(max-width:1300px){
+    main{
+        padding-top: 3%;
+    }
+
+    .secoes_texto{
+        display: flex;
+        flex-direction: column;
+        padding: 5%;  
+
+    }
+
+    .container_img{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+     .titulos_gerais{
+        display: flex;
+        justify-content: center; 
+     }
+
+     header{
+        position: relative;
+        flex-direction: column;
+        gap: 30px;
+     }
+
+     header nav{
+        display: none;
+        height: 50vh;
+     }
+
+     nav ul{
+        flex-wrap: wrap;
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        left: 22%;
+        right: 22%;
+     }
+
+     .hamburger{
+        top: 15%;
+        right: 5%;
+        display: block;
+        position: absolute;
+        color:#fcdc74;
+     }
+
+
+     #menu-toggle:checked ~ nav {
+        display: block;
+    }
+
+    .texto_centro{
+        display: flex;
+        justify-content: center;
+        white-space: nowrap;
+    }
+
+    #passado, #apresentacao, #presente, #futuro, #galeria{
+        scroll-margin-top: 0px;
+    }
+
+}
+
+
+@media(max-width: 480px){
+    .imagens_gerais{
+        width: 55vw;
+        height: auto; 
+    }
+
+    .imagens_gerais2{
+        width: 55vw;
+        height: auto; 
+        
+    }
+
+    .imagens_texto{
+        width: 55vw;
+        height: auto;
+    }
+
+    .paragrafo_comum{
+        display: none;
+    }
+
+    .paragrafo_resumo{
+        display: block;
+        margin-bottom: 4%;
+    }
+    
+
+}
+
+
+@media(min-width:481px) and (max-width:1024px){
+    .imagens_gerais{
+        width: 40vw;
+        height: auto; 
+        
+    }
+
+    .imagens_gerais2{
+        width: 27vw;
+        height: auto; 
+        
+    }
+
+    .imagens_texto{
+        width: 35vw;
+        height: auto;
+    }
+}
+
+
+
+
